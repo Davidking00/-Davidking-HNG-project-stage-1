@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form</title>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#contact-form">Contact</a></li>
+              
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="contact-form">
+            <h1>Contact Me</h1>
+            <form data-testid="contact-form" novalidate>
+                <label for="name" data-testid="name-label">Name:</label>
+                <input type="text" id="name" data-testid="name-input" required>
+                <div data-testid="name-error" class="error-message"></div>
+                <label for="email" data-testid="email-label">Email:</label>
+                <input type="email" id="email" data-testid="email-input" required>
+                <div data-testid="email-error" class="error-message"></div>
+                <label for="subject" data-testid="subject-label">Subject:</label>
+                <input type="text" id="subject" data-testid="subject-input" required>
+                <div data-testid="subject-error" class="error-message"></div>
+                <label for="message" data-testid="message-label">Message:</label>
+                <textarea id="message" data-testid="message-input" required></textarea>
+                <div data-testid="message-error" class="error-message"></div>
+                <button type="submit" data-testid="submit-button">Send</button>
+                <div data-testid="success-message" class="success-message"></div>
+            </form>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+    <a href="about.html" data-testid="about-link">About-me</a>
+
+</body>
+</html>

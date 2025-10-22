@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.error-message {
+    color: red;
+}
+
+.success-message {
+    color: green;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    /* Add mobile-specific styles */
+}
